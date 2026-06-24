@@ -4,7 +4,7 @@ resource "lab" "main" {
 
   settings {
     timelimit {
-      duration   = "60m"
+      duration   = "90m"
       show_timer = true
     }
   }
