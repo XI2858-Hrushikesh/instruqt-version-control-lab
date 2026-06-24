@@ -1,5 +1,5 @@
 resource "lab" "main" {
-  title       = "Version Control Lab"
+  title       = "Version Control Lab - v2"
   description = "A lab to explore version control integration in Instruqt 2.0"
 
   settings {
